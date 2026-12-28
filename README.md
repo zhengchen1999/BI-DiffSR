@@ -9,6 +9,9 @@
 [[paper](https://openreview.net/pdf?id=yXpfrLMIr2)] [[project](https://zhengchen1999.github.io/BI-DiffSR/)] [[arXiv](https://arxiv.org/abs/2406.05723)] [[supplementary material](https://github.com/zhengchen1999/BI-DiffSR/releases/download/v1/Supplementary_Material.pdf)] [[visual results](https://drive.google.com/drive/folders/1-Mfy8XHG55Bc19gAXqNaNitO0GEx7O1r?usp=drive_link)] [[pretrained models](https://drive.google.com/drive/folders/1hoHAG2yoLltloQ0SYv-QLxwk9Y8ZnTnH?usp=drive_link)]
 
 
+[![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/BI-DiffSR/v1/Supplementary_Material.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/BI-DiffSR/releases/tag/v1)
+
+
 
 #### 🔥🔥🔥 News
 
